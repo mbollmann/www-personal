@@ -12,8 +12,9 @@ date: "2026-09-23"
 
 #### 2026
 
-+ {{< bibitem holmström2026systematiccomparisonmultilingualinterpretability nobib />}}
-+ {{< bibitem oji2026probingfactualknowledgetransfer nobib />}}
++ {{< bibitem glocker-etal-2026-outgrowing />}}
++ {{< bibitem holmstrom-etal-2026-systematic />}}
++ {{< bibitem oji-etal-2026-probing />}}
 + {{< bibitem tatariya-etal-2026-good />}}
 + {{< bibitem kunz-etal-2026-dataset >}}
     {{< badge icon="fa-solid fa-table-list" label="Dataset" href="https://github.com/jekunz/translationese" >}}

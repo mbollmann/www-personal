@@ -427,3 +427,71 @@
     ISBN = "979-8-89176-390-6"
 }
 
+@inproceedings{glocker-etal-2026-outgrowing,
+    title = "Outgrowing the Curse of Multilinguality: Scaling Strategies for Efficient Language Adaptation",
+    author = {Glocker, Kevin  and
+      Kukk, K{\"a}triin  and
+      Oji, Romina  and
+      Bollmann, Marcel  and
+      Kuhlmann, Marco  and
+      Kunz, Jenny},
+    editor = "Zhang, Yue  and
+      Xu, Ruifeng  and
+      Purwarianti, Ayu  and
+      Rong, Tong  and
+      Suzuki, Jun",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {IJCNLP}-{AACL} 2026",
+    month = nov,
+    year = "2026",
+    address = "Hengqin, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-aacl.221/",
+    doi = "10.18653/2026.findings-aacl.221",
+    pages = "4329--4344",
+    ISBN = "979-8-89176-444-6",
+    abstract = "Training high-performing language models which include medium- and lower-resource languages remains a challenge. Massively multilingual models still underperform language-specific adaptations, especially at smaller scales, due to the curse of multilinguality. In this work, we investigate scaling as an efficient strategy for adapting pretrained models to new target languages. Through comprehensive ablations matched for data and training FLOPs, we test whether upscaling from English base models enables more effective and resource-efficient adaptation than standard continued pretraining. We find that upscaling is an efficient strategy for improving target-language performance by relieving capacity constraints, especially for higher-resourced languages. An initial upscaling step in English is beneficial for low-resource languages. However, in higher-resource scenarios it is more compute-efficient to directly scale up on the target language, albeit slightly compromising data efficiency for most languages. For multilingual continued pre-training, we identify directly scaling up using the target data as the optimal setup for both data efficiency and reduced English forgetting."
+}
+
+@inproceedings{holmstrom-etal-2026-systematic,
+    title = "A Systematic Comparison of Multilingual Interpretability Methods Reveals Anisotropy-Driven Failures",
+    author = {Holmstr{\"o}m, Oskar  and
+      Bollmann, Marcel  and
+      Kuhlmann, Marco},
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.999/",
+    doi = "10.18653/2026.findings-emnlp.999",
+    pages = "21115--21164",
+    ISBN = "979-8-89176-462-0",
+    abstract = "Multilingual language models develop shared cross-lingual representations, and various interpretability methods claim to quantify this sharing. These methods have been developed largely in isolation, and when they disagree, it is unclear whether the disagreement reflects a property of the model or an artifact of the measurement. We compare four sharing metrics{---}CKA, ANC, GMM dominance per token, and ILO{---}across 21 base models from five families (125M{--}14B parameters) and correlate each with cross-lingual transfer on five downstream tasks. We find that the metrics differ in their quantification of cross-lingual sharing in these models and suggest that the disagreement traces to \textit{anisotropy}, the tendency of representations to cluster in a narrow cone of the embedding space. Only ILO{'}s correlation with cross-lingual transfer (Spearman{'}s {\ensuremath{\rho}} = 0.90) survives controls for model size, family, and per-task variation. We therefore recommend ILO as the primary sharing metric, to be reported alongside anisotropy diagnostics."
+}
+
+@inproceedings{oji-etal-2026-probing,
+    title = "Probing Factual Knowledge Transfer with Training Data Interventions",
+    author = "Oji, Romina  and
+      Braun, Marc  and
+      Bollmann, Marcel  and
+      Kuhlmann, Marco  and
+      Kunz, Jenny",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.2445/",
+    doi = "10.18653/2026.emnlp-main.2445",
+    pages = "55474--55492",
+    ISBN = "979-8-89176-459-0",
+    abstract = "Do multilingual language models transfer factual knowledge across languages during continued pretraining, or do they mostly recall facts learned directly from the target-language data? To answer this question more reliably, we propose an intervention-based framework: starting from an English-pretrained model, we continue pretraining on Persian data from which specific facts have been systematically removed at varying levels of granularity. We construct SIFT, a resource of 500 triples across 20 relations, stratified by the cultural origin of each fact{'}s subject into general (globally prominent) and Persian-related entities, designed for both systematic fact removal from training data and evaluation, with natively written Persian cloze templates. Our results show that fact transfer is very limited: under the strictest removal condition, a large majority of English-acquired facts fail to transfer into Persian. We further show that sentence-level co-occurrence removal is insufficient to eliminate fact signal, and that easier (randomly selected) negative candidate sets substantially inflate apparent transfer by rewarding shallow associative heuristics, while performance on a harder candidate set that allows for less reliance on heuristics is much lower. Finally, we show that source-language entity frequency has a large influence, with Persian-related facts, which are orders of magnitude rarer in the English corpus, hardly transferring."
+}
