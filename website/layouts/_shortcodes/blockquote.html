@@ -1,0 +1,9 @@
+{{- $caption := or (.Get "caption") "" -}}
+<figure>
+  <blockquote class="blockquote">
+    {{ .Inner }}
+  </blockquote>
+  {{ with $caption }}
+  <figcaption class="blockquote-footer">{{ . }}</figcaption>
+  {{ end }}
+</figure>
