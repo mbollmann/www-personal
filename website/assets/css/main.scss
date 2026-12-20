@@ -88,6 +88,16 @@ body {
   background: #fff;
 }
 
+// Stop .container from growing past the lg breakpoint, as Bootstrap's xl/xxl
+// widths (1140px/1320px) make lines too long. Values mirror Bootstrap's
+// $container-max-widths, since we can't change that Sass map when using the
+// precompiled CDN build.
+.container {
+  @media (min-width: 1200px) {
+    max-width: 960px;
+  }
+}
+
 // Bootstrap utilities that aren't part of the default CDN build (negative
 // margins are opt-in and not included in the prebuilt bootstrap.min.css).
 .ms-n4 {

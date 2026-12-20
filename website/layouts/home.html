@@ -1,13 +1,13 @@
 {{ define "main" }}
 <div class="row">
-  <div class="col-lg-9">
+  <div class="col-lg-8">
     {{- with resources.Get "img/marbo59.jpg" }}
     <img src="{{ .RelPermalink }}" alt="Marcel Bollmann" class="d-lg-none float-end ms-3 ms-sm-4 my-2 shadow profile-pic" />
     {{- end -}}
     {{ .Content }}
   </div>
 
-  <div class="col-lg-3">
+  <div class="col-lg-4">
     {{- with resources.Get "img/marbo59.jpg" }}
     <img src="{{ .RelPermalink }}" alt="Marcel Bollmann" class="d-none d-lg-block mx-auto mb-4 shadow profile-pic" />
     {{- end }}
@@ -22,15 +22,15 @@
               <i class="far fa-fw fa-envelope me-2"></i>marcel.b<span class="d-none invisible">wallabies-are-awesome</span>ollmann<span class="d-none">.@...___@.</span>@liu.se <!-- <span class="ms-2 small"><a href="liu-pgp-key.asc"><i class="fas fa-key"></i> PGP KEY</a></span> --><br />
               <i class="ai ai-fw ai-semantic-scholar me-2"></i><a href="https://www.semanticscholar.org/author/Marcel-Bollmann/34887843">Semantic Scholar</a><br />
               <i class="ai ai-fw ai-google-scholar me-2"></i><a href="https://scholar.google.com/citations?user=l3pm9QkAAAAJ">Google Scholar</a><br />
+              <i class="ai ai-fw ai-orcid me-2"></i><a href="https://orcid.org/0000-0003-2598-8150">ORCID: 0000-0003-2598-8150</a><br />
               <i class="fab fa-fw fa-bluesky me-2"></i><a href="https://bsky.app/profile/bollmann.me">Bluesky (@marcel.bollmann.me)</a><br />
               <!-- <i class="fab fa-fw fa-twitter me-2"></i><a href="https://twitter.com/mmbollmann">Twitter (@mmbollmann)</a><br /> -->
               <!-- <i class="fab fa-fw fa-mastodon me-2"></i><a rel="me" href="https://sigmoid.social/@mbollmann">@mbollmann@sigmoid.social</a><br /> -->
-              <i class="fab fa-fw fa-github me-2"></i><a href="https://github.com/mbollmann/">GitHub (@mbollmann)</a><br />
-              <i class="ai ai-fw ai-orcid me-2"></i><a href="https://orcid.org/0000-0003-2598-8150">ORCID (0000-0003-2598-8150)</a><!-- <br /> -->
+              <i class="fab fa-fw fa-github me-2"></i><a href="https://github.com/mbollmann/">GitHub (@mbollmann)</a><!-- <br /> -->
             </address>
             <address class="card-text">
               <strong>Offline</strong><br />
-              Campus Valla, E-huset, <a href="https://link.mazemap.com/2v37wyMT">Room 2G:446</a><br />
+              Campus Valla, E-huset, <a href="https://link.mazemap.com/2v37wyMT">2G:446</a><br />
               <!-- Department of Computer and Information Science (IDA)<br />
                    Linköping University, Sweden<br/> -->
               <br/>
