@@ -1,9 +1,10 @@
 {{- $image := resources.GetMatch (printf "*/%s*" (.Get "src")) -}}
+{{- $height := or (.Get "height") "" -}}
 {{- $alttext := or (.Get "alt") "" -}}
 {{- $caption := or (.Get "caption") "" -}}
 <figure class="figure w-100 text-center">
-  <img class="img-fluid" src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" {{- with $alttext }}alt="{{ . }}"{{- end -}}>
+  <img class="img-fluid" style="max-width: 80%; {{ with $height }}max-height: {{ . }};{{ end }}" src="{{ $image.RelPermalink }}" {{- with $alttext }}alt="{{ . }}"{{- end -}}>
   {{ with $caption }}
-  <figcaption class="figure-caption">{{ . }}</figcaption>
+  <figcaption class="figure-caption">{{ . | markdownify }}</figcaption>
   {{ end }}
 </figure>

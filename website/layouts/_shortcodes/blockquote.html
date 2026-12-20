@@ -1,9 +1,11 @@
-{{- $caption := or (.Get "caption") "" -}}
-<figure>
-  <blockquote class="blockquote">
+{{- $author := or (.Get "author") "" -}}
+{{- $source := or (.Get "source") "" -}}
+{{- $sourcehref := or (.Get "sourcehref") "" -}}
+<figure class="blockquote">
+  <blockquote>
     {{ .Inner }}
   </blockquote>
-  {{ with $caption }}
-  <figcaption class="blockquote-footer">{{ . }}</figcaption>
+  {{ if (or $author $source) }}
+  <figcaption class="blockquote-footer">{{ $author }}{{ if (and $author $source) }} in {{ end }}{{ with $source }}<cite title="Source Title">{{ with $sourcehref }}<a href="{{ . }}">{{ end }}{{ . }}{{ with $sourcehref }}</a>{{ end }}</cite>{{ end }}</figcaption>
   {{ end }}
 </figure>

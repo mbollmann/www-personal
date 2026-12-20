@@ -339,3 +339,26 @@ dl.cv-entries {
         padding-top: .25rem;
     }
 }
+
+/* Bootstrap 6–style blockquotes for Bootstrap 5.3 */
+.blockquote {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding-inline-start: 1rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  border-inline-start: .25rem solid var(--bs-border-color);
+}
+
+.blockquote > *,
+blockquote > *,
+figure.blockquote blockquote {
+  margin-bottom: 0;
+}
+
+.blockquote-footer {
+  margin: 0;                       /* undo v5's -1rem / 1rem margins */
+  font-size: .875rem;
+  color: var(--bs-secondary-color);
+}
